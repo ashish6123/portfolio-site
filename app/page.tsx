@@ -198,7 +198,7 @@ export default function Home() {
 
       <section id="open-source" className="section">
         <div className="shell">
-          <SectionHead eyebrow="Open source" title="Merged upstream" />
+          <SectionHead eyebrow="Open source" title="Upstream contributions" />
           <ul className="border-line flex flex-col border-b">
             {openSource.map((o) => (
               <li key={o.href} className="border-line border-t">
@@ -212,7 +212,7 @@ export default function Home() {
                     <span className="text-muted text-[15px]">{o.detail}</span>
                   </span>
                   <span className="text-accent-text font-mono text-xs">
-                    Merged{" "}
+                    {o.state}{" "}
                     <span
                       aria-hidden="true"
                       className="inline-block transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

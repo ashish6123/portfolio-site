@@ -15,8 +15,8 @@ export const experience: Experience[] = [
     place: "Remote",
     period: "July 2026 to present",
     points: [
-      "Work across two products: AION, a Go-based enterprise LLM gateway, and Conduit, a desktop app for coding agents.",
-      "Fix backend bugs in the AION Go codebase, and build and run benchmarking and acceptance-testing infrastructure for customer pilots.",
+      "Work across two products: AION, an enterprise LLM gateway, and Conduit, a desktop app for coding agents.",
+      "Fix backend bugs in AION, and build and run benchmarking and acceptance-testing infrastructure for customer pilots.",
       "Build Windows support, agent adapters, connectors and diagnostics on Conduit.",
       "Two-person team with the founder, so I own work end to end.",
     ],

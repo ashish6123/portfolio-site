@@ -15,11 +15,11 @@ export const site = {
   headline:
     "I build AI agents that can act on real systems, and the guardrails that stop them doing damage.",
   role: "Forward Deployed Engineer Intern at Infivector. Final-year at IIT Patna.",
-  availability: "Open to FDE, AI and backend roles. Full-time from January 2027.",
+  availability: "Open to FDE, AI and backend roles: full-time, internship or remote contract.",
   about: [
     "Final-year BS student in Computer Science and Data Analytics at IIT Patna (CPI 8.88, graduating July 2027).",
     "I build AI products and integrations, from workflow design through implementation, validation and handoff. My work includes LLM infrastructure, agentic systems, and full-stack products.",
-    "Available now for remote contract projects for 20 to 30 hours per week. Available for full-time roles from January 2027.",
+    "Open to full-time roles, internships and remote contract projects of 20 to 30 hours per week. My college allows full-time work while I study.",
   ],
 } as const;
 
@@ -76,6 +76,7 @@ export type OpenSource = {
   title: string;
   detail: string;
   href: string;
+  state: "Merged" | "Open";
 };
 
 export const openSource: OpenSource[] = [
@@ -84,18 +85,42 @@ export const openSource: OpenSource[] = [
     title: "Stream records in FilterItems and DeduplicateItems",
     detail: "Core fix. The tasks now stream records instead of buffering the whole file.",
     href: "https://github.com/kestra-io/kestra/pull/21997",
+    state: "Merged",
   },
   {
     repo: "kestra-io/kestra",
     title: "Unit tests for a UI widget",
     detail: "A small test contribution to the Kestra UI.",
     href: "https://github.com/kestra-io/kestra/pull/21724",
+    state: "Merged",
   },
   {
     repo: "kestra-io/blueprints",
-    title: "Go benchmark regression gate",
+    title: "Benchmark regression gate",
     detail: "An example workflow that gates on benchstat results.",
     href: "https://github.com/kestra-io/blueprints/pull/4831",
+    state: "Merged",
+  },
+  {
+    repo: "kubeflow/sdk",
+    title: "GPU passthrough for the container backend",
+    detail: "Passes GPUs through to container backend nodes.",
+    href: "https://github.com/kubeflow/sdk/pull/973",
+    state: "Open",
+  },
+  {
+    repo: "kubeflow/sdk",
+    title: "Load container runtimes from Windows paths",
+    detail: "Fixes runtime sources that were rejected on Windows.",
+    href: "https://github.com/kubeflow/sdk/pull/985",
+    state: "Open",
+  },
+  {
+    repo: "kubeflow/sdk",
+    title: "Quote TorchTune dataset overrides",
+    detail: "Keeps dataset overrides parsed as strings.",
+    href: "https://github.com/kubeflow/sdk/pull/989",
+    state: "Open",
   },
 ];
 
@@ -105,11 +130,14 @@ export type SkillGroup = {
 };
 
 export const skills: SkillGroup[] = [
-  { name: "Languages", items: ["Python", "Go", "TypeScript", "SQL"] },
+  { name: "Languages", items: ["Python", "TypeScript", "SQL", "Go"] },
   { name: "Backend and web", items: ["FastAPI", "Next.js", "PostgreSQL", "Supabase"] },
   {
     name: "AI",
     items: ["Claude API", "Gemini API", "Google ADK", "Groq", "Hugging Face"],
   },
-  { name: "Payments and cloud", items: ["Razorpay", "Cloud Run", "Render", "Vercel"] },
+  {
+    name: "Payments and cloud",
+    items: ["PayPal API", "Razorpay", "Cloud Run", "Render", "Vercel"],
+  },
 ];

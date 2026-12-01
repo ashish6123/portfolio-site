@@ -73,15 +73,17 @@ export const projects: Project[] = [
     title: "Limbo",
     kind: "Autonomous payment reconciliation agent",
     summary:
-      "An agent that finds payments stuck between the gateway and the merchant, and recovers them within hard guardrails.",
-    context: "Built for the Razorpay AI Buildathon, Track 03",
+      "An agent that finds payments PayPal captured but the merchant never recorded, and recovers them within hard guardrails.",
+    context: "Built for the PayPal AI Hackathon",
     problem: [
-      "A customer pays and the gateway marks the payment successful. The success webhook to the merchant is lost, delayed, or fails mid-processing.",
-      "The merchant's system records a failed payment, cancels the order, and never issues a refund. The money sits in limbo until the customer escalates.",
+      "A buyer pays and PayPal captures the money. The webhook that should tell the merchant is lost, delayed, or fails mid-processing.",
+      "The merchant's system never records the payment. The money sits in limbo until the buyer complains or opens a dispute.",
     ],
     built: [
       "A reconciliation agent that compares gateway payments with merchant orders, classifies every mismatch, diagnoses the cause, and takes one bounded action: complete the order, replay the webhook, refund, or escalate to a person.",
-      "A public demo where a visitor sends one payment into limbo and watches it recover, streamed from the real audit log.",
+      "A Gemini investigator with three read-only PayPal tools for captures, refunds and disputes, which returns a structured diagnosis.",
+      "PayPal webhooks with signature verification and de-duplication. A dispute on a tracked payment goes to a person at once.",
+      "A public demo where a visitor makes a PayPal sandbox payment and watches it recover, streamed from the real audit log.",
       "Postgres advisory locks, so two scheduler instances overlapping during a deploy can never run the same reconciliation cycle.",
       "A demo_sessions table that ties each demo order to an unguessable token, plus per-IP rate limiting, so the public demo is safe to leave open.",
     ],
@@ -94,7 +96,7 @@ export const projects: Project[] = [
       {
         name: "LLM diagnosis layer",
         detail:
-          "Explains the likely root cause and triages ambiguous cases. It can never move money.",
+          "Gemini reads PayPal records through read-only tools and explains the likely cause. It can never move money.",
       },
       {
         name: "Policy engine",
@@ -111,15 +113,15 @@ export const projects: Project[] = [
       "FastAPI",
       "PostgreSQL",
       "Next.js",
-      "Claude API",
-      "Razorpay",
+      "Gemini API",
+      "PayPal API",
       "Render",
       "Supabase",
       "Vercel",
     ],
     outcome: [
-      "Deployed end to end on Render, Supabase and Vercel, with a live demo anyone can run.",
-      "The key lesson: the real bugs only surfaced in live Razorpay test-mode integration runs, not in mocks.",
+      "Deployed end to end on Render, Supabase and Vercel, with a live demo anyone can run on the PayPal sandbox.",
+      "An earlier Razorpay prototype taught the key lesson: real bugs only surfaced in live test-mode integration runs, not in mocks.",
     ],
     links: [
       { label: "Live demo", href: "https://limbo-ochre.vercel.app/demo" },
@@ -214,7 +216,7 @@ export const projects: Project[] = [
       { name: "Recorder", detail: "Captures routing and response behaviour for every request." },
       { name: "Report", detail: "Compares a run against previous runs." },
     ],
-    stack: ["Go", "Python", "LLM gateway"],
+    stack: ["Python", "Go", "LLM gateway"],
     outcome: [
       "Used to support acceptance testing for customer pilots. Code and results are private.",
     ],
