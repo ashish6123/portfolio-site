@@ -204,7 +204,7 @@ export const projects: Project[] = [
     context: "Infivector, private company repository",
     status: "Private",
     problem: [
-      "Before a customer pilot, the team needs repeatable evidence of how the gateway routes and serves requests, not impressions from manual testing.",
+      "Before a new build ships, the team needs repeatable evidence of how the gateway routes and serves requests, not impressions from manual testing.",
     ],
     built: [
       "A harness that runs a fixed set of task families through the gateway and records how each request was handled.",
@@ -216,10 +216,8 @@ export const projects: Project[] = [
       { name: "Recorder", detail: "Captures routing and response behaviour for every request." },
       { name: "Report", detail: "Compares a run against previous runs." },
     ],
-    stack: ["Python", "Go", "LLM gateway"],
-    outcome: [
-      "Used to support acceptance testing for customer pilots. Code and results are private.",
-    ],
+    stack: ["Python", "LLM gateway"],
+    outcome: ["Used for acceptance testing of new gateway builds. Code and results are private."],
     links: [],
   },
 ];
