@@ -107,6 +107,13 @@ export const openSource: OpenSource[] = [
     state: "Merged",
   },
   {
+    repo: "kestra-io/plugin-monday",
+    title: "Per-run IDs in board and column updates",
+    detail: "Each run now reports the ID it updated, even when runs overlap.",
+    href: "https://github.com/kestra-io/plugin-monday/pull/45",
+    state: "Merged",
+  },
+  {
     repo: "kubeflow/sdk",
     title: "GPU passthrough for the container backend",
     detail: "Passes GPUs through to container backend nodes.",
