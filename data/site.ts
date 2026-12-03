@@ -15,6 +15,11 @@ export const site = {
   headline:
     "I build AI agents that can act on real systems, and the guardrails that stop them doing damage.",
   role: "Forward Deployed Engineer Intern at Infivector. Final-year at IIT Patna.",
+  updated: "last updated December 2026",
+  intro: [
+    "I'm in my final year of Computer Science and Data Analytics at IIT Patna, and I work as a Forward Deployed Engineer intern at Infivector. I build AI agents that act on real systems, and the guardrails that stop them from doing damage. Most of what I write is Python.",
+    "Right now I'm looking for FDE, AI and backend roles: full-time, internship or remote contract. My college allows full-time work while I study, and I graduate in July 2027.",
+  ],
   availability: "Open to FDE, AI and backend roles: full-time, internship or remote contract.",
   about: [
     "Final-year BS student in Computer Science and Data Analytics at IIT Patna (CPI 8.88, graduating July 2027).",

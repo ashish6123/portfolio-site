@@ -15,23 +15,23 @@ export default function Image() {
         flexDirection: "column",
         justifyContent: "space-between",
         padding: "64px 72px",
-        background: "#0b0c0b",
-        color: "#f1f0ea",
+        background: "#fbfaf6",
+        color: "#22201c",
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 26 }}>
-        <div style={{ width: 16, height: 16, borderRadius: 8, background: "#c6f35e" }} />
+        <div style={{ width: 16, height: 16, borderRadius: 8, background: "#a8401c" }} />
         <div
-          style={{ color: "#a0a39a" }}
+          style={{ color: "#6b665c" }}
         >{`${site.title} · IIT Patna · India, open to remote`}</div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
         <div style={{ fontSize: 120, fontFamily: "serif", lineHeight: 1 }}>{site.name}</div>
-        <div style={{ fontSize: 38, lineHeight: 1.3, maxWidth: 960, color: "#a0a39a" }}>
+        <div style={{ fontSize: 38, lineHeight: 1.3, maxWidth: 960, color: "#6b665c" }}>
           {site.positioning}
         </div>
       </div>
-      <div style={{ width: 160, height: 8, background: "#c6f35e" }} />
+      <div style={{ width: 160, height: 2, background: "#a8401c" }} />
     </div>,
     size,
   );

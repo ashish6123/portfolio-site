@@ -19,13 +19,13 @@
 ## Structure
 
 - Content lives in `data/*.ts`. Pages read from there; do not hard-code copy in components when it belongs in data.
-- The home page is one scrolling column of sections: hero, work, experience, open source, about, contact. Project case studies live at `/projects/[slug]`.
+- The home page is one narrow reading column: intro, projects (`#work`), experience, open source, background (`#about`), contact. Case studies live at `/projects/[slug]`. `/resume` previews `public/resume.pdf` in the page with pdf.js (worker copied to `public/` by `scripts/copy-pdf-worker.mjs`); never make a resume link download by default.
+- Keep the look plain and hand-made: serif text, underlined links, no cards, pills, chips, badges, gradients or entrance animations.
 - Section ids double as URL hashes (`/#work`, `/#contact`). Do not rename them without updating the header nav.
-- `profile.md` in the parent folder is the source of truth for facts. Keep `data/` in line with it.
 
 ## Styling
 
-- Colors come only from the tokens in `globals.css` (`--bg`, `--ink`, `--accent` and so on; use `--accent-text` when the accent colors text), defined for dark (default) and light. Never use a literal color in a component.
+- Colors come only from the tokens in `globals.css` (`--bg`, `--ink`, `--accent` and so on; use `--accent-text` when the accent colors text), defined for light (default, follows the system) and dark. Never use a literal color in a component.
 - Do not name a CSS class after a Tailwind utility (for example `contents`, `hidden`, `block`): Tailwind's rule wins and breaks the layout.
 - Check every change at 375px, 768px and 1280px in both themes. The page body must never scroll sideways.
 
